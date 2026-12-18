@@ -1,0 +1,18 @@
+id         = "jfyo2/nightlight-control"
+name       = "Nightlight Control"
+version    = "1.0.0"
+plugin_api = 58
+author     = "jfyo2"
+icon       = "moon-stars"
+description = "A widget for controlling the temperature of Noctalia's nightlight."
+
+[[widget]]
+id    = "button"
+entry = "widget.luau"
+
+[[panel]]
+id        = "panel"
+entry     = "panel.luau"
+width     = 320
+height    = 260
+placement = "attached"
