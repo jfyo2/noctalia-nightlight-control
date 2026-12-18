@@ -3,6 +3,8 @@
 This is a [Noctalia](noctalia.dev) plugin which adds a minimal widget for controlling the functionality of the night light on Noctalia. 
 It consists of a button to toggle the night light between "Disabled", "Running", and "Always On" (like the main menu toggle) and a slider to adjust the temperature of the night light. 
 
+![screenshot](screenshot.png)
+
 Note that this plugin requires Noctalia version v5.7.0 or above to work. This is because controlling the nightlight requires Noctalia plugin API version 58.
 
 Tested on Umbriel 1.0.0.
